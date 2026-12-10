@@ -1,0 +1,372 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Impetu Perfumes | Extractos de Perfume</title>
+  <meta
+    name="description"
+    content="Impetu Perfumes: extractos de perfume de alta concentración y fijación prolongada. Conoce nuestro stock mensual y haz tu pedido directo por WhatsApp."
+  />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="styles.css?v=3" />
+</head>
+<body>
+  <!-- Barra de navegación -->
+  <header class="site-header" id="inicio">
+    <div class="container header-inner">
+      <a href="#inicio" class="brand" aria-label="Ímpetu Perfumes, ir al inicio">
+        <img src="img/logo-impetu.jpg" alt="Logo Ímpetu Perfumes" class="brand-logo" />
+        <span class="brand-text">
+          <span class="brand-name">Ímpetu</span>
+          <span class="brand-sub">Perfumes</span>
+        </span>
+      </a>
+
+      <nav class="nav-links" aria-label="Navegación principal">
+        <a href="#inicio">Presentación</a>
+        <a href="#catalogo">En stock</a>
+        <a href="#nosotros">Extractos</a>
+        <a href="#contacto">Contacto</a>
+      </nav>
+
+      <div class="header-actions">
+        <button
+          type="button"
+          class="cart-trigger"
+          id="openCartBtn"
+          aria-label="Abrir mi selección de perfumes"
+        >
+          <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+            <path d="M6 7h12l-1 13H7L6 7z" />
+            <path d="M9 7V5a3 3 0 0 1 6 0v2" />
+          </svg>
+          <span class="cart-trigger-label">Mi selección</span>
+          <span class="cart-badge" id="cartCount">0</span>
+        </button>
+
+        <button
+          type="button"
+          class="mobile-menu-btn"
+          id="mobileMenuBtn"
+          aria-label="Abrir menú de navegación"
+          aria-expanded="false"
+          aria-controls="mobileNav"
+        >
+          <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <path d="M4 7h16M4 12h16M4 17h16" />
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- Menú desplegable móvil -->
+    <nav class="mobile-nav" id="mobileNav" aria-label="Menú móvil" hidden>
+      <div class="container mobile-nav-inner">
+        <a href="#inicio" class="mobile-nav-link">Presentación</a>
+        <a href="#catalogo" class="mobile-nav-link">En stock</a>
+        <a href="#nosotros" class="mobile-nav-link">Extractos</a>
+        <a href="#contacto" class="mobile-nav-link">Contacto</a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <!-- Presentación / Hero -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <span class="hero-pill">
+            <span class="pill-dot" aria-hidden="true"></span>
+            Stock mensual · <span id="mesStockLabel">Diciembre 2026</span>
+          </span>
+          <h1>Bienvenido a Ímpetu Perfumes.</h1>
+          <p class="hero-lead">
+            Te damos la bienvenida a nuestra selección de <strong>extractos de perfume de 60 ml</strong>: fragancias intensas, elegantes y pensadas para acompañarte todo el día con una fijación superior.
+          </p>
+          <div class="hero-actions">
+            <a href="#catalogo" class="btn btn-white">Ver perfumes en stock</a>
+            <a href="#contacto" class="btn btn-outline-white">Consultar por WhatsApp</a>
+          </div>
+        </div>
+
+        <div class="hero-card">
+          <div class="hero-card-inner">
+            <div class="bottle-showcase">
+              <img src="img/logo-impetu.jpg" alt="Ímpetu Perfumes — Extractos de 60 ml" class="hero-logo-img" />
+            </div>
+            <div class="hero-card-caption">
+              <span>Extractos 60 ml</span>
+              <span>Stock Inmediato</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Bienvenida e introducción: Qué es un extracto y sus ventajas -->
+    <section class="intro-section" id="bienvenida" aria-label="Bienvenida y ventajas de los extractos de perfume">
+      <div class="container">
+        <div class="intro-header">
+          <div class="intro-text-block">
+            <span class="section-eyebrow">Bienvenida</span>
+            <h2>¿Qué es un extracto de perfume?</h2>
+            <p>
+              El <strong>extracto de perfume</strong> (<em>Extrait de Parfum</em>) es la categoría de mayor pureza y concentración dentro de la perfumería. A diferencia de un <em>Eau de Toilette</em> o un <em>Eau de Parfum</em> tradicional, contiene un porcentaje más elevado de aceites esenciales aromáticos y menos alcohol.
+            </p>
+            <p>
+              En <strong>Ímpetu Perfumes</strong> elegimos trabajar exclusivamente con extractos en presentación de <strong>60 ml</strong> para ofrecerte fragancias con mayor profundidad, mejor evolución en tu piel y una duración real que se nota desde la primera aplicación.
+            </p>
+          </div>
+
+          <div class="intro-highlight-box">
+            <span class="intro-highlight-eyebrow">Concentración superior</span>
+            <p class="intro-highlight-stat">Mayor pureza aromática</p>
+            <p class="intro-highlight-desc">
+              Diseñados para quienes buscan que su perfume deje huella, sin tener que reaplicar cada pocas horas.
+            </p>
+          </div>
+        </div>
+
+        <div class="advantages-grid">
+          <article class="advantage-card">
+            <div class="pillar-icon" aria-hidden="true">01</div>
+            <h3>Duración prolongada</h3>
+            <p>Al tener mayor concentración de esencia, el aroma permanece activo durante muchas horas en la piel y aún más en las prendas.</p>
+          </article>
+          <article class="advantage-card">
+            <div class="pillar-icon" aria-hidden="true">02</div>
+            <h3>Rinde mucho más</h3>
+            <p>Con solo 2 o 3 atomizaciones es suficiente para lograr una presencia marcada, haciendo que tu frasco de 60 ml dure mucho más tiempo.</p>
+          </article>
+          <article class="advantage-card">
+            <div class="pillar-icon" aria-hidden="true">03</div>
+            <h3>Estela elegante y fiel</h3>
+            <p>Su menor contenido de alcohol evita el golpe agresivo inicial y permite apreciar con claridad las notas de salida, corazón y fondo.</p>
+          </article>
+          <article class="advantage-card">
+            <div class="pillar-icon" aria-hidden="true">04</div>
+            <h3>Stock curado y directo</h3>
+            <p>Renovamos nuestra selección cada mes con opciones listas para entrega inmediata y pedido directo por WhatsApp.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Catálogo en stock -->
+    <section class="catalog-section" id="catalogo">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="section-eyebrow">Catálogo disponible</span>
+            <h2>Perfumes en stock</h2>
+          </div>
+          <p class="section-desc">
+            Suma los extractos que te interesen a tu selección y envíanos el detalle por WhatsApp para coordinar tu compra.
+          </p>
+        </div>
+
+        <div class="catalog-controls">
+          <div class="filter-tabs" role="tablist" aria-label="Filtrar catálogo">
+            <button type="button" class="filter-btn active" data-filter="Todos" role="tab" aria-selected="true">Todos</button>
+            <button type="button" class="filter-btn" data-filter="StockInmediato" role="tab" aria-selected="false">Stock Inmediato</button>
+            <button type="button" class="filter-btn" data-filter="NuevosIngresos" role="tab" aria-selected="false">Nuevos Ingresos</button>
+            <button type="button" class="filter-btn" data-filter="Masculino" role="tab" aria-selected="false">Masculino</button>
+            <button type="button" class="filter-btn" data-filter="Femenino" role="tab" aria-selected="false">Femenino</button>
+            <button type="button" class="filter-btn" data-filter="Unisex" role="tab" aria-selected="false">Unisex</button>
+            <button type="button" class="filter-btn" data-filter="LineaArabe" role="tab" aria-selected="false">Línea Árabe</button>
+          </div>
+
+          <div class="search-box">
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+              <circle cx="11" cy="11" r="7" />
+              <path d="M20 20l-3.5-3.5" />
+            </svg>
+            <input
+              type="search"
+              id="searchInput"
+              placeholder="Buscar por perfume o marca (ej. Dior, Lattafa, Good Girl)..."
+              aria-label="Buscar perfumes por nombre o marca"
+            />
+          </div>
+        </div>
+
+        <div class="catalog-meta" id="catalogMeta" aria-live="polite"></div>
+
+        <div class="product-grid" id="productGrid"></div>
+      </div>
+    </section>
+
+    <!-- Sobre nuestros extractos -->
+    <section class="about-section" id="nosotros">
+      <div class="container about-grid">
+        <div class="about-content">
+          <span class="section-eyebrow">Nuestra forma de trabajo</span>
+          <h2>Stock mensual seleccionado para vos</h2>
+          <p>
+            En <strong>Ímpetu Perfumes</strong> actualizamos nuestro catálogo una vez al mes para mantener siempre disponibles las fragancias más buscadas: clásicos masculinos y femeninos, opciones unisex y nuestra línea árabe.
+          </p>
+          <p>
+            Si ya sabes qué aroma buscas o quieres asesoramiento según la ocasión, puedes armar tu selección aquí mismo y enviárnosla directo por WhatsApp.
+          </p>
+        </div>
+
+        <div class="about-steps">
+          <h3>Cómo hacer tu pedido</h3>
+          <ol class="steps-list">
+            <li>
+              <span class="step-num">1</span>
+              <div>
+                <strong>Explora el stock del mes</strong>
+                <p>Revisa las familias olfativas, notas y precios disponibles.</p>
+              </div>
+            </li>
+            <li>
+              <span class="step-num">2</span>
+              <div>
+                <strong>Arma tu selección</strong>
+                <p>Pulsa <em>"Agregar al pedido"</em> en los perfumes que quieras llevar o consultar.</p>
+              </div>
+            </li>
+            <li>
+              <span class="step-num">3</span>
+              <div>
+                <strong>Envía por WhatsApp</strong>
+                <p>Abre <em>"Mi selección"</em> y toca el botón de WhatsApp: tu mensaje sale listo con los perfumes elegidos.</p>
+              </div>
+            </li>
+          </ol>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contacto -->
+    <section class="contact-section" id="contacto">
+      <div class="container contact-grid">
+        <div class="contact-info">
+          <span class="section-eyebrow eyebrow-light">Hablemos</span>
+          <h2>Contacto directo y asesoramiento</h2>
+          <p>
+            ¿Dudas entre dos fragancias o buscas una nota en particular? Escríbenos por WhatsApp y te asesoramos según la ocasión o tu estilo.
+          </p>
+
+          <div class="contact-details">
+            <div class="contact-item">
+              <span class="contact-label">Entregas</span>
+              <span class="contact-value" id="ubicacionLabel">Envíos a todo el país · Retiro en punto de entrega</span>
+            </div>
+            <div class="contact-item">
+              <span class="contact-label">Horarios de atención</span>
+              <span class="contact-value" id="horarioLabel">Lunes a Sábado de 10:00 a 20:00 hs</span>
+            </div>
+            <div class="contact-item">
+              <span class="contact-label">Instagram</span>
+              <a href="#" target="_blank" rel="noopener noreferrer" class="contact-link" id="instagramLink">@impetuperfumes</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="contact-card">
+          <h3>¿Ya elegiste tus perfumes?</h3>
+          <p>
+            Puedes enviarnos tu selección armada desde el catálogo o iniciar una conversación directa para recibir recomendaciones personalizadas.
+          </p>
+          <div class="contact-card-actions">
+            <a
+              href="#"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn btn-white btn-full"
+              id="directWhatsappBtn"
+            >
+              Escribir por WhatsApp ahora
+            </a>
+            <button type="button" class="btn btn-outline-white btn-full" id="contactOpenCartBtn">
+              Ver mi selección (<span id="contactCartCount">0</span>)
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Pie de página -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p><strong>Impetu Perfumes</strong> · Extractos de Perfume</p>
+      <p class="footer-note">Stock actualizado mensualmente · Atención personalizada por WhatsApp</p>
+    </div>
+  </footer>
+
+  <!-- Botón flotante para acceso rápido a la selección -->
+  <button
+    type="button"
+    class="floating-cart-btn"
+    id="floatingCartBtn"
+    hidden
+    aria-label="Ver perfumes seleccionados"
+  >
+    <span class="floating-cart-text">
+      <strong id="floatingCount">0 perfumes</strong>
+      <span id="floatingTotal">$0</span>
+    </span>
+    <span class="floating-cart-cta">Enviar por WhatsApp →</span>
+  </button>
+
+  <!-- Panel lateral (Drawer) de selección / pedido -->
+  <div class="drawer-backdrop" id="drawerBackdrop" hidden></div>
+  <aside
+    class="cart-drawer"
+    id="cartDrawer"
+    role="dialog"
+    aria-modal="true"
+    aria-labelledby="drawerTitle"
+    hidden
+  >
+    <div class="drawer-header">
+      <div>
+        <h2 id="drawerTitle">Tu selección</h2>
+        <p class="drawer-subtitle">Revisa los perfumes elegidos antes de enviarlos</p>
+      </div>
+      <button type="button" class="icon-btn" id="closeCartBtn" aria-label="Cerrar panel de selección">
+        ✕
+      </button>
+    </div>
+
+    <div class="drawer-body" id="cartItemsContainer"></div>
+
+    <div class="drawer-footer" id="drawerFooter">
+      <div class="customer-note-group">
+        <label for="customerName">Tu nombre (opcional)</label>
+        <input
+          type="text"
+          id="customerName"
+          placeholder="Ej. Sofía / Martín"
+          maxlength="60"
+        />
+      </div>
+
+      <div class="drawer-summary">
+        <span>Total estimado</span>
+        <strong id="cartTotal">$0</strong>
+      </div>
+
+      <button type="button" class="btn btn-navy btn-full" id="sendWhatsappBtn">
+        Enviar pedido por WhatsApp
+      </button>
+
+      <button type="button" class="btn-text-danger" id="clearCartBtn">
+        Vaciar selección
+      </button>
+    </div>
+  </aside>
+
+  <script src="stock.js?v=2"></script>
+  <script src="app.js?v=2"></script>
+</body>
+</html>
